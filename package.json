@@ -1,0 +1,17 @@
+{
+  "name": "learn-movie-ticket",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A learning-first full-stack movie ticket booking app.",
+  "scripts": {
+    "dev": "node server/src/index.js",
+    "start": "node server/src/index.js"
+  },
+  "keywords": [
+    "full-stack",
+    "movie-ticket"
+  ],
+  "author": "",
+  "license": "MIT"
+}
